@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+psycopg2-binary
+pgvector
+fastembed
+rank-bm25
+openai
+python-dotenv
+pyyaml
