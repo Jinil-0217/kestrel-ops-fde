@@ -37,3 +37,6 @@ def chat_endpoint(payload: ChatRequest):
         return run_agent(user_query=payload.query, user_role=payload.user_role)
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
+
+"docker run --rm -p 8000:8000 --env-file .env -e POSTGRES_HOST=host.docker.internal kestrelops-backend:local"
+"To start the app"
